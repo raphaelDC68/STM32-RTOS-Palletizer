@@ -1,0 +1,33 @@
+---
+
+### 3. Le fichier `.gitignore` (Adapté pour FreeRTOS / Eclipse)
+D'après tes captures d'écran, ce projet est également structuré autour de l'environnement STM32CubeIDE/Eclipse. Crée un fichier **`.gitignore`** à la racine de ton dossier (au même niveau que `.settings` et `app`) et ajoute ceci :
+
+```text
+# Configuration IDE
+.metadata/
+.settings/
+*.launch
+.ide.log
+
+# Fichiers de compilation générés
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.elf
+*.bin
+*.hex
+*.list
+*.map
+
+# Fichiers Make générés automatiquement
+objects.mk
+sources.mk
+objects.list
+subdir.mk
+
+# OS et divers
+.DS_Store
+*.log
